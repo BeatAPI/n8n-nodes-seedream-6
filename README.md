@@ -15,8 +15,8 @@
 Automate **Seedream 6.0 / Seedream 6** (`seedream-5.5`) generation pipelines directly inside **n8n** with automatic `Idempotency-Key` headers, built-in asynchronous polling, a single **BeatAPI API** Bearer credential, and a ready-to-import workflow JSON template.
 
 - **Model Page & Docs:** [beatapi.io/seedream-5-5-api](https://beatapi.io/seedream-5-5-api)
-- **66+ Verified Prompt Gallery (EN/ZH/JA):** [beatapi.io/seedream-5-5-prompts](https://beatapi.io/seedream-5-5-prompts)
-- **Official Launch & SDK 3.8.0 Guide:** [What Is Seedream 5.5? Capabilities, Layer Decomposition & Benchmarks](https://beatapi.io/blog/what-is-seedream-5-5)
+- **Verified Prompt Gallery:** [beatapi.io/seedream-5-5-prompts](https://beatapi.io/seedream-5-5-prompts)
+- **In-Depth Guide & Benchmarks:** [What Is Seedream 5.5? Capabilities, Layer Decomposition & Benchmarks](https://beatapi.io/blog/what-is-seedream-5-5)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
@@ -37,7 +37,7 @@ flowchart LR
 
 | Operation | BeatAPI Endpoint | Description |
 | --- | --- | --- |
-| **Generate / Edit Image** (`generate`) | `POST /v1/images/tasks` | Generate 1K–4K images or edit up to 10 comma-separated reference image URLs. |
+| **Generate / Edit Image** (`generate`) | `POST /v1/images/tasks` | Generate 1K–2K images or edit up to 10 comma-separated reference image URLs. |
 | **Get Task Result** (`getTask`) | `GET /v1/tasks/{task_id}` | Fetch status, output PNG/JPEG URL, and billing metadata for an existing task ID. |
 
 ## Build & Install in Self-Hosted n8n
