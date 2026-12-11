@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-seedream-6",
+  "version": "1.0.0",
+  "description": "n8n community node for Seedream 6 via BeatAPI (seedream-5.5): Seedream 6 watchlist integration running today on BeatAPI live Seedream 5.5 & Beta (from $0.0149/img, 25% off BytePlus, 10 refs & transparent PNG layers).",
+  "keywords": [
+    "seedream-6",
+    "seedream-6-0",
+    "seedream-6-api",
+    "seedream-5-5",
+    "seedream",
+    "bytedance",
+    "ai-image",
+    "ai-image-generation",
+    "text-to-image",
+    "image-to-image",
+    "image-editing",
+    "image-layers",
+    "image-api",
+    "generative-ai",
+    "beatapi",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node",
+    "n8n-community-node-package",
+    "workflow-automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://beatapi.io/seedream-5-5-api",
+  "author": {
+    "name": "BeatAPI",
+    "email": "support@beatapi.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeatAPI/n8n-nodes-seedream-6.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/native-workflow.test.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BeatApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BeatApiSeedream6/BeatApiSeedream6.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
